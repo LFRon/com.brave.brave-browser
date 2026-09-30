@@ -3,7 +3,7 @@ version: "1"
 package:
   id: com.brave.brave-browser
   name: Brave
-  version: 1.95.102.0
+  version: 1.96.59.0
   kind: app
   description: |
     Brave浏览器是一款以隐私保护为核心的开源浏览器,由JavaScript之父Brendan Eich团队开发,并同时默认屏蔽追踪器与恶意广告
@@ -15,8 +15,8 @@ command:
 
 sources:
     - kind: file
-      url: https://github.com/brave/brave-browser/releases/download/v1.95.102/brave-browser-1.95.102-linux-arm64.zip
-      digest: f58f081779a8b13f2a7c5e75f71a7a24fc465023b2e8274b727b48193b6462eb
+      url: https://github.com/brave/brave-browser/releases/download/v1.96.59/brave-browser-1.96.59-linux-arm64.zip
+      digest: faa8a26f1e7c0c3b8632633503f82e571a798212d8e6fe9baba77f0c73509867
 
 build: |
     ## 环境设置
